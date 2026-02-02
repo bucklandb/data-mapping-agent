@@ -1,0 +1,13 @@
+id,label,description,synonyms,expected_type
+patient_id,Patient Identifier,Unique patient identifier,Patient ID|Patient Identifier|MRN,string
+record_id,Record Identifier,Unique record identifier for each visit,Record ID|Visit ID|string
+full_name,Patient Full Name,Full legal name of the patient,Full Name|Name|string
+birth_date,Date of Birth,Patient birth date,DOB|Birth Date|Date of Birth,date
+height_cm,Height in Centimeters,Patient height in cm,Height (cm)|Height|Stature,float
+weight_kg,Weight in Kilograms,Patient weight in kg,Weight (kg)|Weight|Mass,float
+blood_pressure,Blood Pressure,Systolic/Diastolic reading,BP|Blood Pressure|string
+diabetes_status,Diabetes Status,Whether patient has diabetes,Diabetes Status|Diabetic|Has Diabetes,category
+admission_date,Admission Date,Date of admission,Admission Date|Admit Date,date
+lab_a1c,Hemoglobin A1C,Lab test for A1C,A1C|HbA1c|Lab A1C,float
+clinic_id,Clinic Identifier,Clinic site code,Clinic ID|Site ID|string
+id_code,Generic ID Code,Ambiguous ID field,ID|Identifier|string
